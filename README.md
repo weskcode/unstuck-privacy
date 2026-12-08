@@ -1,6 +1,6 @@
 # Unstuck Privacy Notice
 
-Effective date: December 7, 2026. This notice describes Unstuck version 1.0.
+Effective date: December 8, 2026. This notice describes Unstuck version 1.0.
 
 Unstuck is developed by Wesley Keetch. Privacy enquiries can be sent to [weskcode@duck.com](mailto:weskcode@duck.com).
 
@@ -13,7 +13,7 @@ Unstuck doesn't collect any data. Everything you type stays on your iPhone. Ther
 The app saves the following in Apple's on-device storage (UserDefaults). None of it is sent to me or to anyone else.
 
 - Your most recent result: the task you typed, the reasons you picked, the time you said you had, when you decoded it, any plan or outcome note you added, any backup plan you wrote ("If … then I'll …"), and how many times you made the first step smaller. The app keeps it so you can come back to your result later, and uses its date to notice when you return to the same task.
-- App settings: your appearance choice (System, Light or Dark), whether haptic feedback is on, and your "How Unstuck helps you" choices: starting timer length, how time is shown, whether the 30-second heads-up is on, whether reasons appear as a list or one at a time, whether the step guide shows, wording style, and finish celebration.
+- App settings: your appearance choice (System, Light or Dark), whether haptic feedback is on, and your "How Unstuck helps you" choices: starting timer length, how time is shown, whether the 30-second heads-up is on, whether reasons appear as a list or one at a time, whether the step guide shows, wording style, finish celebration, and whether you start with a timer or without one.
 
 Only the latest result is kept. Each new result replaces the one before.
 
